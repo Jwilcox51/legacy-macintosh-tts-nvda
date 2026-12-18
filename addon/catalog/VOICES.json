@@ -1,0 +1,410 @@
+[
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.karen.premium"
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.lee.premium"
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.daniel.premium"
+  },
+  {
+    "name": "Emily",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.emily.premium"
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.serena.premium"
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.moira.premium"
+  },
+  {
+    "name": "Sangeeta",
+    "locale": "en-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.sangeeta.premium"
+  },
+  {
+    "name": "Jill",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.jill.premium"
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.samantha.premium"
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "VoiceGenderMale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tom.premium"
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tessa.premium"
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "VoiceGenderFemale",
+    "era": "mac107",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.fiona.premium"
+  },
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.karen.premium_2"
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.lee.premium_2"
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.daniel.premium_2"
+  },
+  {
+    "name": "Emily",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.emily.premium_2"
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.serena.premium_2"
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.moira.premium_2"
+  },
+  {
+    "name": "Sangeeta",
+    "locale": "en-IN",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.sangeeta.premium_2"
+  },
+  {
+    "name": "Jill",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.jill.premium_2"
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.samantha.premium_2"
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "VoiceGenderMale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tom.premium_2"
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tessa.premium_2"
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "VoiceGenderFemale",
+    "era": "mac108",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.fiona.premium_2"
+  },
+  {
+    "name": "Karen",
+    "locale": "en-AU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.karen.premium_3"
+  },
+  {
+    "name": "Lee",
+    "locale": "en-AU",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.lee.premium_3"
+  },
+  {
+    "name": "Daniel",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.daniel.premium_3"
+  },
+  {
+    "name": "Kate",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.kate.premium_3"
+  },
+  {
+    "name": "Oliver",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.oliver.premium_3"
+  },
+  {
+    "name": "Serena",
+    "locale": "en-GB",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.serena.premium_3"
+  },
+  {
+    "name": "Moira",
+    "locale": "en-IE",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.moira.premium_3"
+  },
+  {
+    "name": "Veena",
+    "locale": "en-IN",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.veena.premium_3"
+  },
+  {
+    "name": "Allison",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.allison.premium_3"
+  },
+  {
+    "name": "Ava",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.ava.premium_3"
+  },
+  {
+    "name": "Samantha",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.samantha.premium_3"
+  },
+  {
+    "name": "Susan",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.susan.premium_3"
+  },
+  {
+    "name": "Tom",
+    "locale": "en-US",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tom.premium_3"
+  },
+  {
+    "name": "Tessa",
+    "locale": "en-ZA",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.tessa.premium_3"
+  },
+  {
+    "name": "Fiona",
+    "locale": "en-scotland",
+    "gender": "",
+    "era": "mac109",
+    "footprint": null,
+    "voiceID": "com.apple.speech.synthesis.voice.fiona.premium_3"
+  },
+  {
+    "name": "Catherine",
+    "locale": "en-AU",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Catherine",
+    "locale": "en-AU",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  },
+  {
+    "name": "Gordon",
+    "locale": "en-AU",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Gordon",
+    "locale": "en-AU",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  },
+  {
+    "name": "Arthur",
+    "locale": "en-GB",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Arthur",
+    "locale": "en-GB",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  },
+  {
+    "name": "Martha",
+    "locale": "en-GB",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Martha",
+    "locale": "en-GB",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  },
+  {
+    "name": "Aaron",
+    "locale": "en-US",
+    "gender": "male",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Aaron",
+    "locale": "en-US",
+    "gender": "male",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  },
+  {
+    "name": "Nicky",
+    "locale": "en-US",
+    "gender": "female",
+    "era": null,
+    "footprint": "compact",
+    "voiceID": null
+  },
+  {
+    "name": "Nicky",
+    "locale": "en-US",
+    "gender": "female",
+    "era": null,
+    "footprint": "premium",
+    "voiceID": null
+  }
+]
